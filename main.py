@@ -3,7 +3,7 @@
 import os
 
 ENTRY = (
-    "Day 3 update: auth, billing, and search are rewritten, tests green, "
+    "Status, day three: auth, billing, and search are rewritten, tests green, "
     "docs updated. The original one-line fix goes in Thursday, right after "
     "the database migration it inspired."
 )
